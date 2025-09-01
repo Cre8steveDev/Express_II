@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Apple MacBook",
+        "price": 57000,
+        "condition": "New",
+        "freeShipping": true,
+        "id": 5106
+    },
+    {
+        "name": "Apple MacBook",
+        "price": 57000,
+        "condition": "New",
+        "freeShipping": true,
+        "id": 7646
+    },
+    {
+        "name": "Lenovo Thinkpad",
+        "price": 250000,
+        "condition": "UK Used",
+        "freeShipping": false,
+        "id": 5294
+    },
+    {
+        "name": "iPhone Pro Max",
+        "price": 450000,
+        "condition": "UK Used",
+        "freeShipping": true,
+        "id": 6958
+    }
+]
